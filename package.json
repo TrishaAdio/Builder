@@ -1,0 +1,24 @@
+{
+  "name": "mc-builder-bots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minecraft 1.21 Java builder bot swarm, driven from Telegram. Upload a .schem, tp the bots to a field, run .build.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "reconfigure": "node src/index.js --reconfigure",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.23.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "minecraft-data": "^3.79.0",
+    "prismarine-nbt": "^2.7.0",
+    "telegraf": "^4.16.3",
+    "vec3": "^0.1.10"
+  }
+}

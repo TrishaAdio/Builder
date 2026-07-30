@@ -1,0 +1,12 @@
+node_modules/
+
+# Holds the Telegram bot token
+config.json
+
+# Uploaded schematics
+schematics/
+
+# Microsoft auth token cache
+.minecraft-auth/
+
+*.log
